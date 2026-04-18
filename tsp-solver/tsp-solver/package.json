@@ -1,0 +1,15 @@
+{
+  "name": "tsp-solver",
+  "version": "1.0.0",
+  "description": "A web application to solve the Traveling Salesman Problem using Hill Climbing and Simulated Annealing algorithms.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  },
+  "author": "Your Name",
+  "license": "ISC"
+}
